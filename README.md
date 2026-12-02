@@ -4,4 +4,4 @@
 ## What I've covered so far
 - HTML: structure, forms, tables
 - CSS: selectors, box model, Flexbox, Grid, responsive design, transitions
-- - JavaScript: variables, data types, operators, comparison operators, if/else, else if
+- JavaScript: variables, data types, operators, comparison operators, if/else, else if , loops , accumulator
